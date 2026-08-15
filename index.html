@@ -1,242 +1,380 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Sishuku（私淑）の公式サイト。個人制作ゲームを公開しています。" />
-  <meta name="theme-color" content="#0c0d10" />
-  <title>Sishuku | Indie Games</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+
+  <meta charset="utf-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta
+    name="description"
+    content="Sishukuの公式サイト。個人制作のブラウザゲーム・PCゲームを公開しています。"
+  >
+
+  <title>
+    Sishuku | Indie Game Developer
+  </title>
+
+  <link
+    rel="icon"
+    type="image/png"
+    href="./images/sishuku-logo.png"
+  >
+
+  <link
+    rel="stylesheet"
+    href="./style.css"
+  >
+
 </head>
+
+
 <body>
-  <header class="site-header" id="top">
+
+
+  <!-- ========================================
+       ヘッダー
+  ========================================= -->
+
+  <header class="site-header">
+
     <div class="header-inner">
-      <a class="brand" href="#top" aria-label="Sishuku トップへ">
-        <div class="brand-mark" aria-hidden="true">
-          <span class="brand-s">S</span>
-        </div>
-        <span class="brand-name">Sishuku</span>
+
+
+      <!-- ロゴ -->
+
+      <a
+        class="brand"
+        href="./index.html"
+      >
+        <span>S</span>ISHUKU
       </a>
 
-      <button class="menu-button" id="menuButton" aria-label="メニューを開く" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
 
-      <nav class="nav" id="nav">
-        <a href="#games">GAMES</a>
-        <a href="#news">NEWS</a>
-        <a href="#about">ABOUT</a>
-        <a href="#contact">CONTACT</a>
+      <!-- ナビゲーション -->
+
+      <nav
+        class="nav"
+        aria-label="メインナビゲーション"
+      >
+
+        <a href="./index.html">
+          トップ
+        </a>
+
+        <a href="./games.html">
+          ゲーム
+        </a>
+
+        <a href="./about.html">
+          Sishukuについて
+        </a>
+
+        <a href="./privacy.html">
+          プライバシー
+        </a>
+
+        <a href="./contact.html">
+          お問い合わせ
+        </a>
+
       </nav>
+
     </div>
+
   </header>
 
+
+
+  <!-- ========================================
+       メイン
+  ========================================= -->
+
   <main>
+
+
+    <!-- ========================================
+         HERO
+    ========================================= -->
+
     <section class="hero">
-      <div class="hero-glow hero-glow-1"></div>
-      <div class="hero-glow hero-glow-2"></div>
-      <div class="hero-content reveal">
-        <div class="hero-mark" aria-hidden="true">S</div>
-        <p class="eyebrow">INDIE GAME DEVELOPER</p>
-        <h1>Sishuku</h1>
-        <p class="hero-copy">
-          小さな違和感や、ちょっと変な遊びを。<br />
-          Sishukuは個人制作ゲームを公開しています。
+
+
+      <div>
+
+
+        <p class="eyebrow">
+          INDIE GAME DEVELOPMENT
         </p>
-        <a class="primary-button" href="#games">
-          ゲームを見る
-          <span aria-hidden="true">↓</span>
-        </a>
+
+
+
+        <p>
+          自分が作りたいものを作っています。
+        </p>
+
+
+        <div class="button-row">
+
+
+          <a
+            class="btn primary"
+            href="./games.html"
+          >
+            ゲームを見る
+          </a>
+
+
+          <a
+            class="btn"
+            href="./about.html"
+          >
+            Sishukuについて
+          </a>
+
+
+        </div>
+
+
       </div>
+
+
+
+      <!-- Sishukuロゴ -->
+
+      <div class="hero-mark-wrap">
+
+        <div class="hero-mark">
+
+          <img
+            src="./images/sishuku-logo.png"
+            alt="Sishuku"
+            class="sishuku-logo"
+          >
+
+        </div>
+
+      </div>
+
+
     </section>
 
-    <section class="section games-section" id="games">
-      <div class="section-inner">
-        <div class="section-heading reveal">
-          <p class="section-kicker">PLAY NOW</p>
-          <h2>GAMES</h2>
-          <p>公開中・制作中のゲーム</p>
-        </div>
 
-        <div class="game-grid">
-          <article class="game-card featured reveal">
-            <div class="game-visual hangaku-visual">
-              <div class="game-badge">BROWSER GAME</div>
-              <div class="discount-sticker">半額</div>
-              <div class="shelf">
-                <div class="product"></div>
-                <div class="product"></div>
-                <div class="product"></div>
-              </div>
-              <div class="game-title-art">
-                <span>半額</span>
-                <strong>ハンター</strong>
-              </div>
-            </div>
 
-            <div class="game-info">
-              <div class="game-meta">
-                <span>REFLEX</span>
-                <span>1 PLAYER</span>
-                <span>WEB</span>
-              </div>
-              <h3>半額ハンター</h3>
-              <p class="game-catch">貼られた瞬間、奪い取れ！</p>
-              <p class="game-description">
-                スーパーの値引きシールを狙う反射神経ゲーム。
-                店員のフェイントとライバルの手をかいくぐり、目当ての商品を手に入れよう。
-              </p>
+    <!-- ========================================
+         半額ハンター
+    ========================================= -->
 
-              <div class="game-actions">
-                <!-- href を公開中の半額ハンターURLに変更してください -->
-                <a class="play-button" href="#" onclick="return showLinkNotice();">
-                  <span class="play-icon">▶</span>
-                  PLAY
-                </a>
-                <span class="status">公開準備中</span>
-              </div>
-            </div>
-          </article>
+    <section class="section">
 
-          <article class="game-card coming-soon reveal">
-            <div class="coming-visual">
-              <span class="plus">＋</span>
-            </div>
-            <div class="game-info compact">
-              <div class="game-meta"><span>NEXT GAME</span></div>
-              <h3>Coming Soon</h3>
-              <p>次のゲームを制作中。</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
 
-    <section class="section news-section" id="news">
-      <div class="section-inner narrow">
-        <div class="section-heading left reveal">
-          <p class="section-kicker">UPDATES</p>
-          <h2>NEWS</h2>
-        </div>
+      <div class="section-head">
 
-        <div class="news-list reveal">
-          <article class="news-item">
-            <time datetime="2026-08">2026.08</time>
-            <div>
-              <span class="news-tag">SITE</span>
-              <p>Sishuku公式サイトを公開しました。</p>
-            </div>
-          </article>
-          <article class="news-item">
-            <time datetime="2026-08">2026.08</time>
-            <div>
-              <span class="news-tag">GAME</span>
-              <p>「半額ハンター」公開準備中。</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
 
-    <section class="section about-section" id="about">
-      <div class="section-inner about-grid">
-        <div class="section-heading left reveal">
-          <p class="section-kicker">WHO WE ARE</p>
-          <h2>ABOUT</h2>
-        </div>
+        <div>
 
-        <div class="about-copy reveal">
-          <h3>Sishuku <span>— 私淑 —</span></h3>
-          <p>
-            Sishukuは、個人でゲームを制作・公開する活動名です。
-            シンプルなルールの中に、思わずもう一度遊びたくなる仕掛けを入れた作品を目指しています。
+          <p class="eyebrow">
+            FEATURED GAME
           </p>
+
+          <h2>
+            半額ハンター
+          </h2>
+
+        </div>
+
+
+        <p class="section-lead">
+          スーパーの商品に半額シールが貼られた瞬間を狙う、
+          短時間で遊べる反射神経ゲームです。
+        </p>
+
+
+      </div>
+
+
+
+      <div class="feature-game">
+
+
+        <div class="feature-copy">
+
+
+          <span class="game-badge">
+            BROWSER GAME
+          </span>
+
+
+          <h3>
+            貼られた瞬間、奪い取れ。
+          </h3>
+
+
           <p>
-            ブラウザゲームを中心に、さまざまなジャンルの作品を公開していきます。
+            目当ての商品だけを見極め、
+            フェイントや他のお客さんに惑わされず
+            連続GETを目指します。
           </p>
+
+
+          <a
+            class="btn primary"
+            href="./games/hangaku-hunter/index.html"
+          >
+            プレイする
+          </a>
+
+
         </div>
+
+
+
+        <div class="feature-visual">
+          半額
+        </div>
+
+
       </div>
+
+
     </section>
 
-    <section class="section follow-section">
-      <div class="section-inner narrow">
-        <div class="section-heading reveal">
-          <p class="section-kicker">FOLLOW SISHUKU</p>
-          <h2>SNS</h2>
-          <p>新作・アップデート情報はこちら</p>
+
+
+    <!-- ========================================
+         Sishuku
+    ========================================= -->
+
+    <section class="section">
+
+
+      <div class="section-head">
+
+
+        <div>
+
+          <p class="eyebrow">
+            SISHUKU
+          </p>
+
+          <h2>
+            個人でゲームを作っています。
+          </h2>
+
         </div>
 
-        <div class="social-links reveal">
-          <!-- href を各SNSのURLに変更してください -->
-          <a href="#" class="social-card" onclick="return showSocialNotice('X');">
-            <span class="social-icon">𝕏</span>
-            <span>
-              <strong>X</strong>
-              <small>Development & News</small>
-            </span>
-            <span class="arrow">↗</span>
-          </a>
 
-          <a href="#" class="social-card" onclick="return showSocialNotice('YouTube');">
-            <span class="social-icon">▶</span>
-            <span>
-              <strong>YouTube</strong>
-              <small>Gameplay & Trailer</small>
-            </span>
-            <span class="arrow">↗</span>
-          </a>
-
-          <a href="#" class="social-card" onclick="return showSocialNotice('TikTok');">
-            <span class="social-icon">♪</span>
-            <span>
-              <strong>TikTok</strong>
-              <small>Short Clips</small>
-            </span>
-            <span class="arrow">↗</span>
-          </a>
-        </div>
       </div>
-    </section>
 
-    <section class="section contact-section" id="contact">
-      <div class="section-inner narrow">
-        <div class="contact-box reveal">
-          <p class="section-kicker">CONTACT</p>
-          <h2>お問い合わせ</h2>
+
+
+      <div class="simple-grid">
+
+
+        <article class="card">
+
+
+          <h3>
+            ゲーム一覧
+          </h3>
+
+
           <p>
-            ゲーム・活動に関するお問い合わせはこちらから。
+            公開中・開発中の作品をまとめています。
           </p>
-          <!-- メールアドレスが決まったら href と表示文字を変更してください -->
-          <a href="mailto:your-email@example.com" class="contact-button">
-            your-email@example.com
-          </a>
-        </div>
+
+
+          <div class="button-row">
+
+            <a
+              class="btn"
+              href="./games.html"
+            >
+              ゲーム一覧を見る
+            </a>
+
+          </div>
+
+
+        </article>
+
+
+
+        <article class="card">
+
+
+
+
+          <p>
+            Sishukuついて掲載しています。
+          </p>
+
+
+          <div class="button-row">
+
+            <a
+              class="btn"
+              href="./about.html"
+            >
+              詳しく見る
+            </a>
+
+          </div>
+
+
+        </article>
+
+
       </div>
+
+
     </section>
+
+
   </main>
 
-  <footer class="footer">
+
+
+  <!-- ========================================
+       フッター
+  ========================================= -->
+
+  <footer class="site-footer">
+
     <div class="footer-inner">
-      <div class="footer-brand">
-        <div class="brand-mark small" aria-hidden="true"><span class="brand-s">S</span></div>
-        <span>Sishuku</span>
+
+
+      <div>
+        © 2026 Sishuku
       </div>
+
 
       <div class="footer-links">
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="credits.html">Credits</a>
-        <a href="#top">Back to Top ↑</a>
+
+        <a href="./about.html">
+          Sishukuについて
+        </a>
+
+        <a href="./privacy.html">
+          プライバシーポリシー
+        </a>
+
+        <a href="./contact.html">
+          お問い合わせ
+        </a>
+
       </div>
 
-      <p class="copyright">© 2026 Sishuku</p>
+
     </div>
+
   </footer>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="script.js"></script>
 </body>
+
 </html>
